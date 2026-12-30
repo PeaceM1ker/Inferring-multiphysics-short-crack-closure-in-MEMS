@@ -4,12 +4,6 @@
 
 This repository contains the code and experimental data for *Inferring multiphysics short-crack closure in MEMS*. AIM-PINN couples an attention-based neural network to the MSCG-EC crack-growth law to estimate the number of loading cycles needed to reach a given crack length in a silicon micromirror at a specified temperature and peak shear stress.
 
-## Results
-
-![Crack length versus loading cycles for silicon micromirrors at four temperatures and two peak shear stresses](results/eight_conditions.svg)
-
-The points show equivalent crack lengths inferred from resonance measurements. Solid blue curves show neural network predictions, and dashed orange curves show MSCG-EC predictions. The rows correspond to peak shear stresses of 85.91 MPa (top) and 64.43 MPa (bottom). Temperature increases from 80 to 180 °C from left to right.
-
 ## Requirements
 
 Use Python 3.11.13 in a fresh environment. [requirements.txt](requirements.txt) pins the versions of NumPy, Matplotlib and PyTorch. Training uses CUDA when available and otherwise runs on the CPU.
